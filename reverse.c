@@ -1,4 +1,4 @@
-#define _POSIX_C_SOURCE 200809L /* getline() */
+#define _POSIX_C_SOURCE 200809L 
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -6,7 +6,7 @@
 #include <sys/stat.h>
 #include <sys/types.h>
 
-/* Yksi rivi. Lista rakennetaan alkuun lisaten, joten se on valmiiksi kaanteinen */
+/* Yksi rivi. Lista rakennetaan alkuun lisäten, joten se on valmiiksi kaanteinen */
 typedef struct Line {
     char *text;
     size_t length;
